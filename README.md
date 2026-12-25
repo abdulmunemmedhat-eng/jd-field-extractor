@@ -64,6 +64,6 @@ The project reports **0.857 F1** across the five fields on pasted text alone, on
 
 ## Licensing and attribution
 
-The original code is available under the [MIT License](LICENSE). MIT does not cover `skills-dict.json`; see the [third-party notices](THIRD_PARTY.md) for its source terms.
+The original application code in this revision is offered under the [PolyForm Noncommercial License 1.0.0](LICENSE). This does not change the terms of earlier releases. `skills-dict.json` is not covered by the code license; see the [third-party notices](THIRD_PARTY.md) for its source terms.
 
 This service uses the ESCO classification of the European Commission. The skills vocabulary includes an abridged and modified adaptation of ESCO.
